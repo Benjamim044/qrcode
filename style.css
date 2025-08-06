@@ -1,0 +1,76 @@
+/* Melhorar visual dos inputs desabilitados */
+input[type=number]:disabled {
+  background-color: #ffe6e6; /* tom suave alinhado com o tema vermelho */
+  border-color: #f5c6cb;
+  cursor: not-allowed;
+  color: #a94442; /* texto mais apagado */
+}
+
+/* Melhorar foco em inputs e checkboxes para acessibilidade */
+input[type="checkbox"]:focus-visible,
+input[type="number"]:focus-visible {
+  outline: 3px solid #b71c1c;
+  outline-offset: 2px;
+  box-shadow: 0 0 4px #b71c1c;
+}
+
+/* Alinhar melhor os itens no formulário */
+.d-flex.align-items-center > label {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Margem entre checkbox e input */
+.form-check-input {
+  margin-right: 1rem;
+}
+
+/* Botão com sombra para mais “clicável” */
+.btn-danger {
+  box-shadow: 0 4px 8px rgba(183, 28, 28, 0.4);
+  transition: box-shadow 0.3s ease;
+}
+.btn-danger:hover, .btn-danger:focus {
+  box-shadow: 0 6px 12px rgba(183, 28, 28, 0.6);
+}
+
+/* Sombras e transições suaves no modal */
+.modal-content {
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(183, 28, 28, 0.4);
+  transition: transform 0.3s ease;
+  transform: scale(0.95);
+}
+.modal.show .modal-content {
+  transform: scale(1);
+}
+
+/* Textos mais consistentes e espaçamento melhor */
+#totalPedido, #totalModal {
+  font-weight: 700;
+  color: #b71c1c;
+  font-size: 1.5rem;
+}
+
+/* Mobile: aumentar largura dos inputs de quantidade */
+@media (max-width: 575.98px) {
+  input[type=number] {
+    width: 50% !important;
+  }
+}
+
+/* Imagens do carrossel: largura total, altura reduzida */
+.carousel-item {
+  width: 100%;
+  height: 350px; /* ajuste conforme necessário */
+  position: relative;
+  overflow: hidden;
+  background-color: #000; /* opcional */
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* imagem inteira */
+  object-position: center;
+}

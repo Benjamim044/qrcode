@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cardápio - Sabor & Sabor Lanches</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/logo.png" alt="Logo Sabor & Sabor" height="40" class="me-2" />
+      <span>Sabor & Sabor Lanches</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Alternar navegação">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link active" href="cardapio.html">Cardápio</a></li>
+        <li class="nav-item"><a class="nav-link" href="pedido.html">Pedido</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Conteúdo Cardápio -->
+<section class="container my-5">
+  <h1 class="mb-4 text-center">Nosso Cardápio</h1>
+  <p class="text-center mb-5">
+    Escolha seus lanches e bebidas preferidos, adicione ao pedido na próxima página.
+    Trabalhamos apenas com pagamento via PIX para maior praticidade.
+  </p>
+
+  <h3 class="text-danger">Lanches</h3>
+  <table class="table table-striped table-hover shadow-sm">
+    <thead class="table-danger">
+      <tr>
+        <th>Produto</th>
+        <th>Descrição</th>
+        <th>Preço (R$)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Xis Mega</td><td>Pão, carne, queijo, alface, tomate, bacon, ovo e molho especial</td><td>25.00</td></tr>
+      <tr><td>Pastel de Carne</td><td>Massa crocante e recheio de carne temperada</td><td>10.00</td></tr>
+      <tr><td>Cachorro Quente Tradicional</td><td>Pão, salsicha, purê, milho, ervilha, maionese e batata palha</td><td>15.00</td></tr>
+      <tr><td>Xis Salada</td><td>Pão, hambúrguer, alface, tomate e maionese vegana</td><td>22.00</td></tr>
+      <tr><td>Xis Duplo</td><td>Dois hambúrgueres, queijo, alface, tomate e cebola caramelizada</td><td>28.00</td></tr>
+      <tr><td>Pastel de Queijo</td><td>Massa crocante com recheio cremoso de queijo</td><td>10.00</td></tr>
+      <tr><td>Cachorro Quente com Bacon</td><td>Delicioso cachorro quente com bacon crocante</td><td>18.00</td></tr>
+    </tbody>
+  </table>
+
+  <h3 class="mt-5 text-danger">Bebidas</h3>
+  <table class="table table-striped table-hover shadow-sm">
+    <thead class="table-danger">
+      <tr>
+        <th>Produto</th>
+        <th>Descrição</th>
+        <th>Preço (R$)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Refrigerante</td><td>Geladinho para acompanhar seu lanche</td><td>8.00</td></tr>
+      <tr><td>Suco Natural</td><td>Refrescante e saudável</td><td>7.00</td></tr>
+      <tr><td>Água Mineral</td><td>Para quem gosta de simplicidade</td><td>5.00</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Sobre -->
+<section class="container my-5 p-4 bg-light rounded shadow-sm">
+  <h3 class="text-danger">Sobre Nós</h3>
+  <p>
+    O Sabor & Sabor Lanches nasceu da paixão por oferecer os melhores lanches da cidade com qualidade e carinho.
+    Buscamos sempre inovar no sabor e proporcionar uma experiência agradável para nossos clientes.
+  </p>
+</section>
+
+<!-- Contato -->
+<section class="container my-4 p-4 bg-light rounded shadow-sm">
+  <h3 class="text-danger">Contato</h3>
+  <p>Email: contato@sabor&amp;sabor.com</p>
+  <p>Telefone: (11) 99999-9999</p>
+  <p>Endereço: Rua dos Sabores, 123 - São Paulo, SP</p>
+</section>
+
+<!-- Footer -->
+<footer class="bg-danger text-white text-center py-4 mt-auto shadow">
+  <div class="container">
+    <p class="mb-1">&copy; 2025 Sabor & Sabor Lanches. Todos os direitos reservados.</p>
+    <p class="mb-0">Contato: contato@sabor&amp;sabor.com | Tel: (11) 99999-9999</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
