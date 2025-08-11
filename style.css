@@ -75,5 +75,5 @@ input[type="number"]:focus-visible {
   object-position: center;
 }
 body {
-  padding-top: 80px; /* Ajuste conforme a altura real da sua navbar */
+  padding-top: 100px; /* Ajuste conforme a altura real da sua navbar */
 }
